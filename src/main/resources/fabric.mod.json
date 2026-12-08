@@ -1,0 +1,27 @@
+{
+	"schemaVersion": 1,
+	"id": "mobs-no-grief",
+	"version": "${version}",
+	"name": "Mobs No Grief",
+	"description": "Creeper, ghast fireball and BetterNether hydrogen jellyfish explosions still deal damage but no longer destroy blocks or start fires.",
+	"authors": [
+		"Darkvodou"
+	],
+	"contributors": [
+		"Wenhan (original Creeper No Break)"
+	],
+	"contact": {
+		"sources": "https://github.com/Darkvodou/mobs-no-grief"
+	},
+	"license": "MIT",
+	"icon": "assets/mobs-no-grief/icon.png",
+	"environment": "*",
+	"mixins": [
+		"mobsnogrief.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.5",
+		"minecraft": "26.3",
+		"java": ">=25"
+	}
+}
